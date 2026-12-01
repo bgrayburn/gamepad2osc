@@ -13,8 +13,7 @@
     };
   };
 
-  # https://devenv.sh/pre-commit-hooks/
-  pre-commit.hooks.prettier.enable = true;
+  git-hooks.hooks.prettier.enable = true;
 
   # https://devenv.sh/processes/
   processes.gamepad2osc.exec = "npm run start";
