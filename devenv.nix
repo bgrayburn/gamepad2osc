@@ -4,11 +4,13 @@
   # https://devenv.sh/packages/
   packages = [ pkgs.git ];
 
-  # https://devenv.sh/languages/
-  # languages.nix.enable = true;
   languages.javascript = {
     enable = true;
-    npm.install.enable = true;
+    package = pkgs.nodejs_22;
+    npm = {
+      enable = true;
+      install.enable = true;
+    };
   };
 
   # https://devenv.sh/pre-commit-hooks/
