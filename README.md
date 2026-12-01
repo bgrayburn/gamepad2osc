@@ -11,9 +11,12 @@ to send OSC messages in response to a game controller connected over bluetooth o
 
 ## setup
 
-- install dependencies with `npm install`
+- use Node.js 22.12 or newer and install dependencies with `npm ci`
 - run the app with `npm start`
 - open [http://localhost:3000](http://localhost:3000) to view it in the browser
+
+Run `npm run build` for the production bundle (`dist/`) and `npm test` for the
+OSC transport smoke test.
 
 ## TODO
 
