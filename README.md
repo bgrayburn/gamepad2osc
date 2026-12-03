@@ -11,12 +11,20 @@ to send OSC messages in response to a game controller connected over bluetooth o
 
 ## setup
 
-- use Node.js 22.12 or newer and install dependencies with `npm ci`
-- run the app with `npm start`
+- use Node.js 22.12 or newer and enable pnpm with `corepack enable pnpm`
+  (install Corepack first if your Node.js distribution doesn't include it)
+- install dependencies with `pnpm install --frozen-lockfile`
+- run the app with `pnpm start`
 - open [http://localhost:3000](http://localhost:3000) to view it in the browser
 
-Run `npm run build` for the production bundle (`dist/`) and `npm test` for the
+If switching from npm, remove the old `node_modules` directory before installing.
+
+Run `pnpm build` for the production bundle (`dist/`) and `pnpm test` for the
 OSC transport smoke test.
+
+With Devenv 2.4, `devenv shell` sets up Node.js and pnpm and installs dependencies.
+Use `devenv up` to start the app. If you use direnv, run `direnv allow` to
+activate the shell automatically.
 
 ## TODO
 

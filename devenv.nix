@@ -8,14 +8,17 @@
   # languages.nix.enable = true;
   languages.javascript = {
     enable = true;
-    npm.install.enable = true;
+    package = pkgs.nodejs_22;
+    corepack.enable = true;
   };
 
+  enterShell = "pnpm install --frozen-lockfile";
+
   # https://devenv.sh/pre-commit-hooks/
-  pre-commit.hooks.prettier.enable = true;
+  git-hooks.hooks.prettier.enable = true;
 
   # https://devenv.sh/processes/
-  processes.gamepad2osc.exec = "npm run start";
+  processes.gamepad2osc.exec = "pnpm start";
 
   # See full reference at https://devenv.sh/reference/options/
 }
