@@ -1,0 +1,6 @@
+overrides:
+  "@vercel/container>tar": "^7.5.22"
+
+allowBuilds:
+  esbuild: true
+  fsevents: false
